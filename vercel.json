@@ -11,6 +11,26 @@
       "statusCode": 308
     },
     {
+      "source": "/sitemap.xml",
+      "destination": "https://re-frame.kr/company-sitemap.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/about",
+      "destination": "https://re-frame.kr/company/",
+      "statusCode": 308
+    },
+    {
+      "source": "/about/",
+      "destination": "https://re-frame.kr/company/",
+      "statusCode": 308
+    },
+    {
+      "source": "/:path+/",
+      "destination": "https://re-frame.kr/:path+/",
+      "statusCode": 308
+    },
+    {
       "source": "/:path*",
       "destination": "https://re-frame.kr/:path*",
       "statusCode": 308
