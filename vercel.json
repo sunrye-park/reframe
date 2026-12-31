@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://re-frame.kr/",
+      "statusCode": 308
+    },
+    {
       "source": "/index.html",
       "destination": "https://re-frame.kr/",
       "statusCode": 308
